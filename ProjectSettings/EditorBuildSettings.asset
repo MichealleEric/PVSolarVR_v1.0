@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1045 &1
+EditorBuildSettings:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Scenes:
+  - enabled: 0
+    path: Assets/Scenes/SampleScene.unity
+    guid: 99c9720ab356a0642a771bea13969a05
+  - enabled: 0
+    path: Assets/Scenes/Scene_MainMenu.unity
+    guid: 7720f15b1131f5a449b6cf0848fa527d
+  - enabled: 1
+    path: Assets/Scenes/Scene_Installation.unity
+    guid: b74f0f6a043550e4c9e022c6f53c8e77
+  - enabled: 1
+    path: Assets/Scenes/Scene_FaultSimulation.unity
+    guid: d0d5e18256b12b1469df2de85bc8abfc
+  m_configObjects:
+    Unity.XR.Oculus.Settings: {fileID: 11400000, guid: 91547ec5408e3e14a975598884c82aeb, type: 2}
+    com.unity.dt.app-ui: {fileID: 11400000, guid: 1b1c20d82303e4b5781c3ef50ac1449f, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 052faaac586de48259a63d0c4782560b, type: 3}
+    com.unity.xr.arfoundation.simulation_settings: {fileID: 11400000, guid: 320bdd0ec0085024ca8700c85b7bd69d, type: 2}
+    com.unity.xr.management.loader_settings: {fileID: 11400000, guid: 1e7e81c4e68d6b54b8585070f349cd71, type: 2}
+    com.unity.xr.openxr.settings4: {fileID: 11400000, guid: c2e59de2d6e3f304c8a83c3a37498d72, type: 2}
+    xr.sdk.mock-hmd.settings: {fileID: 11400000, guid: 041a40cc570fd314483206a5a2f3ff5b, type: 2}
